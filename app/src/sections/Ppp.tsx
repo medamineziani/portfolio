@@ -22,6 +22,7 @@ import {
   mobilityRoadmap,
   civicActivities,
   personalCommunications,
+  carbonTrips,
 } from "@/data/career";
 import { useLanguage, t } from "@/lib/i18n";
 import { ppp as text, projects as projectsText } from "@/data/uiText";
@@ -169,6 +170,34 @@ export default function Ppp() {
                   <p className="text-sm text-gray-300 leading-relaxed">{t(step.text, lang)}</p>
                 </div>
               ))}
+            </div>
+            <div className={`${card} mb-10`}>
+              <h4 className="text-lg font-semibold text-white mb-2">{t(text.carbonTitle, lang)}</h4>
+              <p className="text-sm text-gray-400 leading-relaxed mb-4">{t(text.carbonIntro, lang)}</p>
+              <div className="overflow-x-auto">
+                <table className="w-full text-sm text-gray-300">
+                  <tbody>
+                    {carbonTrips.map((c, i) => (
+                      <tr key={i} className="border-b border-white/10">
+                        <td className="py-2 pr-4">{t(c.route, lang)}</td>
+                        <td className="py-2 pr-4 text-gray-500">
+                          {c.count} {t(text.carbonTrips, lang)} · {t(c.mode, lang)}
+                        </td>
+                        <td className="py-2 text-right whitespace-nowrap">{c.kg.toLocaleString(lang)} kgCO2e</td>
+                      </tr>
+                    ))}
+                    <tr>
+                      <td className="py-2 pr-4 font-semibold text-white" colSpan={2}>
+                        {t(text.carbonTotal, lang)}
+                      </td>
+                      <td className="py-2 text-right whitespace-nowrap font-semibold text-cyan-400">
+                        {carbonTrips.reduce((a, c) => a + c.kg, 0).toLocaleString(lang)} kgCO2e
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <p className="text-xs text-gray-500 mt-3 leading-relaxed">{t(text.carbonAssumptions, lang)}</p>
             </div>
             <h4 className="text-lg font-semibold text-white mb-3">{t(text.optionalProjects, lang)}</h4>
             <div className="grid md:grid-cols-3 gap-6">
@@ -341,7 +370,7 @@ export default function Ppp() {
                       className="inline-flex items-center gap-1 text-xs text-cyan-400 hover:text-cyan-300"
                     >
                       <ExternalLink className="w-3 h-3" />
-                      {t(text.source, lang)}
+                      {r.sourceLabel ? t(r.sourceLabel, lang) : t(text.source, lang)}
                     </a>
                   )}
                 </div>

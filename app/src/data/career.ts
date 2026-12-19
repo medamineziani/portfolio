@@ -20,6 +20,7 @@ export interface RoleModel {
   takeaway: Bilingual;
   mentor?: boolean;
   sourceUrl?: string;
+  sourceLabel?: Bilingual;
 }
 
 /** The 3 role models I spoke with (as presented in the pitch video). "takeaway" is my own analysis. */
@@ -28,17 +29,19 @@ export const roleModels: RoleModel[] = [
     name: "Rachid Rabih",
     mentor: true,
     jobTitle: {
-      fr: "Responsable à la Société Générale (États-Unis)",
-      en: "Head at Société Générale (USA)",
+      fr: "Managing Director, Head of Quants R&D, Global Markets Americas, Société Générale CIB (New York)",
+      en: "Managing Director, Head of Quants R&D, Global Markets Americas, Société Générale CIB (New York)",
     },
     path: {
-      fr: "Il m'a raconté son passage de l'ingénierie technique à l'ingénierie financière.",
-      en: "He told me about his move from technical engineering to financial engineering.",
+      fr: "Ingénieur diplômé de CentraleSupélec (1997-2000) avec un master en finance à Paris-Sorbonne, il a été quant chez Proof9, Société Générale et Thomson Reuters, puis à Londres, avant de diriger depuis 2011 la R&D quantitative des marchés financiers pour les Amériques, à New York. Il m'a raconté son passage de l'ingénierie technique à l'ingénierie financière.",
+      en: "An engineer from CentraleSupélec (1997-2000) with a master's in finance from Paris-Sorbonne, he worked as a quant at Proof9, Société Générale and Thomson Reuters, then in London, before leading quantitative R&D for the Americas from New York since 2011. He told me about his move from technical engineering to financial engineering.",
     },
     takeaway: {
-      fr: "J'ai beaucoup appris sur l'adaptation à de nouveaux défis.",
-      en: "I learned a lot about adapting to new challenges.",
+      fr: "J'ai beaucoup appris sur l'adaptation à de nouveaux défis : on peut partir d'une formation d'ingénieur et construire une carrière en finance.",
+      en: "I learned a lot about adapting to new challenges: one can start from an engineering education and build a career in finance.",
     },
+    sourceUrl: "https://www.linkedin.com/in/rrabih/",
+    sourceLabel: { fr: "Profil LinkedIn (consulté le 19/12/2026)", en: "LinkedIn profile (accessed 19/12/2026)" },
   },
   {
     name: "Salim Quesri",
@@ -155,10 +158,10 @@ export interface CivicActivity {
 /** Civic engagement mapped to the UN Sustainable Development Goals (SDGs), with the skills developed. */
 export const civicActivities: CivicActivity[] = [
   {
-    title: { fr: "Bénévole à la banque alimentaire", en: "Volunteer at the food bank" },
+    title: { fr: "Bénévole à la Banque alimentaire (France)", en: "Volunteer at the Banque alimentaire (France)" },
     text: {
-      fr: "Engagement bénévole auprès d'une banque alimentaire, au service des personnes qui en ont besoin.",
-      en: "Volunteer work at a food bank, serving people in need.",
+      fr: "Première participation bénévole à la Banque alimentaire, au service des personnes qui ont besoin d'aide alimentaire.",
+      en: "First volunteer participation at the Banque alimentaire, serving people who need food assistance.",
     },
     sdgs: [
       { n: 2, label: { fr: "Faim zéro", en: "Zero hunger" } },
@@ -189,4 +192,24 @@ export const personalCommunications = [
   { name: "Rachid Rabih", year: "2026" },
   { name: "Salim Quesri", year: "2026" },
   { name: "Paul", year: "2026" },
+];
+
+export interface CarbonTrip {
+  route: Bilingual;
+  count: number;
+  mode: Bilingual;
+  kg: number;
+}
+
+/**
+ * Estimated carbon footprint of the trips made while studying at ENSEEIHT (tourism or family visits, not study mobility).
+ * Assumptions: round trips; plane for Agadir and Milan (great-circle distance + 95 km); train for trips within France.
+ * Emission factors (indicative, ADEME): plane 0.187 kgCO2e/passenger.km (1000-3500 km) and 0.258 (under 1000 km), TGV 0.003.
+ */
+export const carbonTrips: CarbonTrip[] = [
+  { route: { fr: "Toulouse – Agadir", en: "Toulouse – Agadir" }, count: 4, mode: { fr: "Avion", en: "Plane" }, kg: 2774 },
+  { route: { fr: "Toulouse – Milan", en: "Toulouse – Milan" }, count: 1, mode: { fr: "Avion", en: "Plane" }, kg: 383 },
+  { route: { fr: "Toulouse – Marseille", en: "Toulouse – Marseille" }, count: 1, mode: { fr: "Train", en: "Train" }, kg: 2 },
+  { route: { fr: "Toulouse – Toulon", en: "Toulouse – Toulon" }, count: 1, mode: { fr: "Train", en: "Train" }, kg: 3 },
+  { route: { fr: "Toulouse – Paris", en: "Toulouse – Paris" }, count: 1, mode: { fr: "Train", en: "Train" }, kg: 4 },
 ];

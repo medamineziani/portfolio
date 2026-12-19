@@ -169,6 +169,17 @@ export const ppp = {
     fr: "Le powerlifting nourrit mes projets Deadlift AI et PowerForm AI : je relie ma pratique sportive à mon métier d'ingénieur.",
     en: "Powerlifting feeds my Deadlift AI and PowerForm AI projects: I connect my sport to my engineering work.",
   } as Bilingual,
+  carbonTitle: { fr: "Empreinte carbone de mes déplacements", en: "Carbon footprint of my travel" } as Bilingual,
+  carbonIntro: {
+    fr: "Estimation des trajets faits pendant mes études à l'ENSEEIHT. Il s'agit de voyages touristiques ou de visites de famille : aucun n'est une mobilité d'études.",
+    en: "Estimate of the trips made during my studies at ENSEEIHT. They are tourist trips or family visits: none is a study mobility.",
+  } as Bilingual,
+  carbonTotal: { fr: "Total estimé", en: "Estimated total" } as Bilingual,
+  carbonTrips: { fr: "aller-retour", en: "round trip(s)" } as Bilingual,
+  carbonAssumptions: {
+    fr: "Hypothèses : allers-retours ; avion pour Agadir et Milan (distance à vol d'oiseau + 95 km), train pour les trajets en France ; facteurs d'émission indicatifs de l'ADEME : avion 0,187 kgCO2e par passager.km (1 000 à 3 500 km) et 0,258 (moins de 1 000 km), TGV 0,003. Estimation à affiner.",
+    en: "Assumptions: round trips; plane for Agadir and Milan (great-circle distance + 95 km), train for trips within France; indicative ADEME emission factors: plane 0.187 kgCO2e per passenger.km (1,000 to 3,500 km) and 0.258 (under 1,000 km), TGV 0.003. Estimate to be refined.",
+  } as Bilingual,
   sdgTitle: { fr: "Mes engagements et les Objectifs de développement durable (ODD)", en: "My commitments and the Sustainable Development Goals (SDGs)" } as Bilingual,
   sdgLabel: { fr: "ODD", en: "SDG" } as Bilingual,
   skillsDeveloped: { fr: "Compétences développées", en: "Skills developed" } as Bilingual,
