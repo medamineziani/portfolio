@@ -141,8 +141,8 @@ export const ppp = {
   projectsLabel: { fr: "projets", en: "projects" } as Bilingual,
   mobilityTitle: { fr: "Mon projet de mobilité internationale", en: "My international mobility project" } as Bilingual,
   mobilityText: {
-    fr: "La mobilité dure 17 semaines en semestre 9, avec un niveau d'anglais B2+ à valider. Trois pistes, chacune alignée sur un modèle professionnel :",
-    en: "The mobility lasts 17 weeks in semester 9, with an English level of B2+ to validate. Three ideas, each aligned with a role model:",
+    fr: "La mobilité dure 17 semaines en semestre 9, avec un niveau d'anglais B2+ à valider. Voici les trois projets présentés dans ma vidéo :",
+    en: "The mobility lasts 17 weeks in semester 9, with an English level of B2+ to validate. These are the three projects presented in my video:",
   } as Bilingual,
   mobilityNote: {
     fr: "Projets envisagés, à confirmer avec mon tuteur PPP et le service des relations internationales.",
@@ -168,6 +168,10 @@ export const ppp = {
     en: "Powerlifting feeds my Deadlift AI and PowerForm AI projects: I connect my sport to my engineering work.",
   } as Bilingual,
   careerTitle: { fr: "Mon projet de carrière", en: "My career project" } as Bilingual,
+  careerGoal: {
+    fr: "Mon objectif : créer ma propre entreprise et avoir un impact positif sur la société. Pour y arriver, je veux continuer à progresser techniquement, acquérir une expérience internationale et échanger avec des professionnels inspirants.",
+    en: "My goal: build my own business and make a positive impact on society. To get there, I want to keep improving my technical skills, gain international experience and connect with inspiring professionals.",
+  } as Bilingual,
   download: { fr: "Télécharger (PDF)", en: "Download (PDF)" } as Bilingual,
   linkedin: { fr: "Profil LinkedIn", en: "LinkedIn profile" } as Bilingual,
   linkedinOpen: { fr: "Ouvrir LinkedIn", en: "Open LinkedIn" } as Bilingual,
@@ -175,8 +179,8 @@ export const ppp = {
   pitchScript: { fr: "Script du pitch", en: "Pitch script" } as Bilingual,
   roleModels: { fr: "Trois modèles professionnels", en: "Three role models" } as Bilingual,
   roleModelsNote: {
-    fr: "Profils analysés à partir de sources publiques. L'analyse (\"ce que j'en retiens\") est la mienne.",
-    en: "Profiles analysed from public sources. The analysis (\"what I take from it\") is my own.",
+    fr: "Trois personnes avec qui j'ai échangé. Leur parcours est tel qu'ils me l'ont raconté ; \"ce que j'en retiens\" est mon analyse.",
+    en: "Three people I spoke with. Their paths are as they told me; \"what I take from it\" is my own analysis.",
   } as Bilingual,
   takeaway: { fr: "Ce que j'en retiens", en: "What I take from it" } as Bilingual,
   source: { fr: "Source", en: "Source" } as Bilingual,

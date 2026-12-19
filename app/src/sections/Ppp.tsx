@@ -17,7 +17,6 @@ import { personalInfo, projects, responsibilities, languages, interests } from "
 import {
   careerCvs,
   pitchVideoUrl,
-  pitchScript,
   roleModels,
   mobilityProjects,
 } from "@/data/career";
@@ -162,13 +161,15 @@ export default function Ppp() {
                 <div key={i} className={card}>
                   <Globe2 className="w-6 h-6 text-cyan-400 mb-3" />
                   <p className="font-semibold text-white mb-1">{t(m.destination, lang)}</p>
-                  <p className="text-xs text-cyan-400 mb-3">
-                    {t(text.alignedWith, lang)} : {m.alignedWith}
-                  </p>
+                  {m.alignedWith && (
+                    <p className="text-xs text-cyan-400 mb-3">
+                      {t(text.alignedWith, lang)} : {m.alignedWith}
+                    </p>
+                  )}
                   <p className="text-sm text-gray-300 mb-2">{t(m.host, lang)}</p>
                   <p className="text-sm text-gray-400 leading-relaxed mb-3">{t(m.goal, lang)}</p>
                   <div className="flex flex-wrap gap-2">
-                    {m.tags.map((tag) => (
+                    {(m.tags ?? []).map((tag) => (
                       <span key={tag} className="px-2 py-0.5 text-xs rounded-lg bg-white/5 border border-white/10 text-gray-400">
                         {tag}
                       </span>
@@ -245,7 +246,8 @@ export default function Ppp() {
 
           {/* 6. Career development */}
           <TabsContent value="career">
-            <h3 className="text-xl font-semibold text-white mb-4">{t(text.careerTitle, lang)}</h3>
+            <h3 className="text-xl font-semibold text-white mb-3">{t(text.careerTitle, lang)}</h3>
+            <p className="text-gray-400 leading-relaxed mb-6 max-w-3xl">{t(text.careerGoal, lang)}</p>
             <div className="grid sm:grid-cols-3 gap-6 mb-10">
               {careerCvs.map((cv) => (
                 <div key={cv.lang} className={card}>
@@ -283,15 +285,17 @@ export default function Ppp() {
                   <p className="text-sm text-gray-400 leading-relaxed mb-3">{t(r.path, lang)}</p>
                   <p className="text-xs text-gray-500 mb-1">{t(text.takeaway, lang)}</p>
                   <p className="text-sm text-gray-300 leading-relaxed mb-3">{t(r.takeaway, lang)}</p>
-                  <a
-                    href={r.sourceUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1 text-xs text-cyan-400 hover:text-cyan-300"
-                  >
-                    <ExternalLink className="w-3 h-3" />
-                    {t(text.source, lang)}
-                  </a>
+                  {r.sourceUrl && (
+                    <a
+                      href={r.sourceUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1 text-xs text-cyan-400 hover:text-cyan-300"
+                    >
+                      <ExternalLink className="w-3 h-3" />
+                      {t(text.source, lang)}
+                    </a>
+                  )}
                 </div>
               ))}
             </div>
@@ -310,17 +314,6 @@ export default function Ppp() {
                 </div>
               </div>
             )}
-
-            <details className={card}>
-              <summary className="cursor-pointer text-base font-semibold text-white">
-                {t(text.pitchScript, lang)}
-              </summary>
-              <div className="mt-4 space-y-3 text-sm text-gray-400 leading-relaxed">
-                {pitchScript.map((p, i) => (
-                  <p key={i}>{p}</p>
-                ))}
-              </div>
-            </details>
           </TabsContent>
         </Tabs>
       </div>
