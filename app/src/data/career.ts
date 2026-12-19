@@ -10,7 +10,8 @@ export const careerCvs = [
 ];
 
 /** Embeddable URL of the 2-3 min English elevator pitch (YouTube/Vimeo embed link). Set it once recorded. */
-export const pitchVideoUrl: string | null = null;
+export const pitchVideoUrl: string | null =
+  "https://drive.google.com/file/d/1yznRxuIinukpWABixfUGBDzx7dCqTct6/preview";
 
 /** Elevator pitch script (English, about 2.5 minutes). Same text as /ppp/PPP.md. */
 export const pitchScript: string[] = [
