@@ -87,7 +87,7 @@ export const education = [
   },
 ];
 
-export type ProjectCategory = "ai" | "agents" | "apps" | "data" | "network" | "hardware" | "systems" | "cyber";
+export type ProjectCategory = "ai" | "agents" | "apps" | "data" | "network" | "hardware" | "systems" | "cloud" | "cyber";
 
 export interface Project {
   title: Bilingual;
@@ -102,6 +102,19 @@ export interface Project {
 }
 
 export const projects: Project[] = [
+  {
+    title: { fr: "Chaîne DevSecOps Kubernetes & Azure", en: "DevSecOps Pipeline: Kubernetes & Azure" },
+    organization: { fr: "Projet personnel", en: "Personal project" },
+    year: "2026",
+    description: {
+      fr: "API Python livrée par une chaîne DevSecOps complète : pipeline CI qui bloque les vulnérabilités corrigeables (Trivy, bandit), image durcie, déploiement automatique sur Kubernetes (Pod Security restricted, NetworkPolicies, secrets) avec tests de fumée, et infrastructure Azure (AKS, ACR, Key Vault) décrite en Terraform avec authentification Entra ID, autoscaling borné et tags de coûts. Le Terraform est validé mais pas encore déployé sur Azure.",
+      en: "Python API delivered through a full DevSecOps chain: CI pipeline that blocks fixable vulnerabilities (Trivy, bandit), hardened image, automatic Kubernetes deployment (Pod Security restricted, NetworkPolicies, secrets) with smoke tests, and Azure infrastructure (AKS, ACR, Key Vault) described in Terraform with Entra ID authentication, bounded autoscaling and cost tags. The Terraform is validated but not yet deployed on Azure.",
+    },
+    tags: ["Docker", "Kubernetes", "Terraform", "Azure", "GitHub Actions", "Trivy"],
+    icon: "Cloud",
+    categories: ["cloud", "cyber"],
+    githubUrl: "https://github.com/medamineziani/devsecops-k8s-azure",
+  },
   {
     title: { fr: "Minishell : interpréteur de commandes", en: "Minishell: Command Interpreter" },
     organization: { fr: "Projet personnel", en: "Personal project" },

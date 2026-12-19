@@ -27,7 +27,7 @@ Keep dates, titles and project names identical on the CV, LinkedIn and the e-por
 
 2nd-year engineering student at ENSEEIHT (Toulouse INP), majoring in Computer Architecture & Networks, coming from scientific preparatory classes in Morocco.
 
-I like to understand a system from the hardware up to the application. Recent work: an SPI controller in VHDL that reads a joystick on a Nexys 4 DDR FPGA; a Unix shell in C (fork/exec, pipes, redirections, signals); a multi-tenant SaaS for medical practices (Next.js, Prisma, PostgreSQL); an AI powerlifting video-analysis SaaS.
+I like to understand a system from the hardware up to the application. Recent work: an SPI controller in VHDL that reads a joystick on a Nexys 4 DDR FPGA; a Unix shell in C (fork/exec, pipes, redirections, signals); a DevSecOps pipeline (Docker, Kubernetes, Terraform on Azure, Trivy); a multi-tenant SaaS for medical practices (Next.js, Prisma, PostgreSQL); an AI powerlifting video-analysis SaaS.
 
 Internships in Agadir: IT network administration (VLAN, DHCP/DNS, troubleshooting) and Industry 4.0 projects (IoT simulator in Python/C, VLAN/OSPF/QoS network design in Cisco Packet Tracer, OpenCV pallet quality-control PoC).
 
@@ -37,7 +37,7 @@ Looking for a 2-month internship between June and September 2027 in systems, net
 
 Élève-ingénieur en 2ᵉ année à l'ENSEEIHT (Toulouse INP), filière Architecture des Ordinateurs et Réseaux, issu des CPGE scientifiques au Maroc.
 
-J'aime comprendre un système du matériel jusqu'à l'application. Travaux récents : un contrôleur SPI en VHDL qui lit un joystick sur FPGA Nexys 4 DDR ; un shell Unix en C (fork/exec, tubes, redirections, signaux) ; un SaaS multi-cabinets pour la gestion médicale (Next.js, Prisma, PostgreSQL) ; un SaaS d'analyse vidéo de powerlifting par IA.
+J'aime comprendre un système du matériel jusqu'à l'application. Travaux récents : un contrôleur SPI en VHDL qui lit un joystick sur FPGA Nexys 4 DDR ; un shell Unix en C (fork/exec, tubes, redirections, signaux) ; une chaîne DevSecOps (Docker, Kubernetes, Terraform sur Azure, Trivy) ; un SaaS multi-cabinets pour la gestion médicale (Next.js, Prisma, PostgreSQL) ; un SaaS d'analyse vidéo de powerlifting par IA.
 
 Stages à Agadir : administration réseau IT (VLAN, DHCP/DNS, dépannage) et projets Industrie 4.0 (simulateur IoT Python/C, réseau VLAN/OSPF/QoS sous Cisco Packet Tracer, PoC de contrôle qualité de palettes avec OpenCV).
 
@@ -53,7 +53,7 @@ Final text. Change the role models or mobility ideas here and in `app/src/data/c
 
 > Hello, I'm Mohamed Amine Ziani, a second-year engineering student at ENSEEIHT in Toulouse, majoring in Computer Architecture and Networks.
 >
-> **Present.** I build systems from the hardware up. I wrote an SPI controller in VHDL that reads a joystick on an FPGA board, a Unix shell in C with pipes and signals, and a multi-tenant SaaS for medical practices. What I bring is rigor at the low level and the ability to ship a complete, working product.
+> **Present.** I build systems from the hardware up. I wrote an SPI controller in VHDL that reads a joystick on an FPGA board, a Unix shell in C with pipes and signals, and a DevSecOps pipeline that scans, hardens and deploys a service to Kubernetes. What I bring is rigor at the low level and the ability to ship a complete, working product.
 >
 > **Past, briefly.** I did two years of scientific preparatory classes in Morocco, where I led the student union and ran maths and computer science workshops. This summer I completed two internships in Agadir: IT network administration, then Industry 4.0 projects, where I built an IoT simulator in Python and C, designed a VLAN, OSPF and QoS network in Cisco Packet Tracer, and prototyped a computer-vision pallet check with OpenCV.
 >

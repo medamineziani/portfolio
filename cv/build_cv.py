@@ -77,6 +77,8 @@ CONTENT = {
         ],
         "h_proj": "Projets",
         "proj": [
+            ("Chaîne DevSecOps Kubernetes & Azure", "Docker · Kubernetes · Terraform · GitHub Actions", "devsecops-k8s-azure",
+             "Pipeline CI qui bloque les vulnérabilités (Trivy, bandit), image durcie, déploiement automatique sur Kubernetes (Pod Security, NetworkPolicies), infrastructure Azure (AKS, Key Vault) en Terraform."),
             ("Contrôleur SPI pour joystick sur FPGA", "VHDL · Nexys 4 DDR", "fpga-joystick-spi",
              "Maître SPI : échange d'un octet (automate à états), trames de 3 puis 5 octets décodant axes X/Y sur 10 bits et 3 boutons du Pmod JSTK, banc de test."),
             ("Minishell : interpréteur de commandes", "C · POSIX", "minishell",
@@ -85,8 +87,6 @@ CONTENT = {
              "MVP SaaS d'analyse vidéo de powerlifting par IA : authentification et base Supabase, paiements Stripe, API Claude, rapports PDF, déployé sur Vercel."),
             ("Medora : SaaS de gestion de cabinet médical", "Next.js · Prisma · PostgreSQL", None,
              "SaaS multi-cabinets (isolation des données par cabinet), rôles Titulaire/Médecin/Secrétaire, agenda, facturation, rappels."),
-            ("Laboratoire de Cybersécurité", "Kali Linux · VirtualBox", None,
-             "Environnement de pentest isolé (VM Kali + cible Ubuntu) : reconnaissance, exploitation, post-exploitation."),
         ],
         "h_skills": "Compétences",
         "skills": [
@@ -148,6 +148,8 @@ CONTENT = {
         ],
         "h_proj": "Projects",
         "proj": [
+            ("DevSecOps Pipeline: Kubernetes & Azure", "Docker · Kubernetes · Terraform · GitHub Actions", "devsecops-k8s-azure",
+             "CI pipeline that blocks vulnerabilities (Trivy, bandit), hardened image, automatic Kubernetes deployment (Pod Security, NetworkPolicies), Azure infrastructure (AKS, Key Vault) in Terraform."),
             ("SPI Joystick Controller on FPGA", "VHDL · Nexys 4 DDR", "fpga-joystick-spi",
              "SPI master: single-byte exchange (state machine), then 3- and 5-byte frames decoding the Pmod JSTK's 10-bit X/Y axes and 3 buttons, with a testbench."),
             ("Minishell: Command Interpreter", "C · POSIX", "minishell",
@@ -156,8 +158,6 @@ CONTENT = {
              "SaaS MVP for AI powerlifting video analysis: Supabase auth and database, Stripe payments, Claude API, PDF reports, deployed on Vercel."),
             ("Medora: Medical Practice SaaS", "Next.js · Prisma · PostgreSQL", None,
              "Multi-practice SaaS (per-practice data isolation), Owner/Doctor/Secretary roles, scheduling, billing, reminders."),
-            ("Cybersecurity Lab", "Kali Linux · VirtualBox", None,
-             "Isolated pentesting environment (Kali VM + Ubuntu target): reconnaissance, exploitation, post-exploitation."),
         ],
         "h_skills": "Skills",
         "skills": [

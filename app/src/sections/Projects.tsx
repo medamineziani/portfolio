@@ -12,6 +12,7 @@ import {
   Store,
   Cpu,
   Terminal,
+  Cloud,
   Code2,
   Github,
   Calendar,
@@ -35,6 +36,7 @@ const iconMap: Record<string, React.ComponentType<{ className?: string }>> = {
   Store,
   Cpu,
   Terminal,
+  Cloud,
 };
 
 export default function Projects() {

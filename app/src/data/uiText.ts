@@ -61,6 +61,7 @@ export const projects = {
     systems: { fr: "Systèmes & OS", en: "Systems & OS" } as Bilingual,
     hardware: { fr: "Architecture & FPGA", en: "Architecture & FPGA" } as Bilingual,
     network: { fr: "Réseaux & IoT", en: "Networks & IoT" } as Bilingual,
+    cloud: { fr: "Cloud & DevSecOps", en: "Cloud & DevSecOps" } as Bilingual,
     cyber: { fr: "Cybersécurité", en: "Cybersecurity" } as Bilingual,
   } as Record<string, Bilingual>,
 };
