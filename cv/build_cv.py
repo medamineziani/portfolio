@@ -24,7 +24,7 @@ PUBLIC = ROOT.parent / "app" / "public" / "cv"
 # --- contact (edit here) ------------------------------------------------------
 # The CAM course requires the school address prenom.nom@etu.toulouse-inp.fr on
 # the CV. Replace EMAIL with it once you have confirmed the exact address.
-EMAIL = "medamine.ziani85@gmail.com"
+EMAIL = "ziani.mohamedamine@etu.toulouse-inp.fr"
 PHONE = "+33 7 73 96 39 17"
 LINKEDIN = "linkedin.com/in/mohamed-amine-ziani"
 GITHUB = "github.com/medamineziani"

@@ -1,5 +1,6 @@
-import { MapPin, Mail, Phone, Linkedin, ChevronDown, Sparkles } from "lucide-react";
+import { MapPin, Mail, Phone, Linkedin, ChevronDown, Sparkles, FileDown } from "lucide-react";
 import { personalInfo } from "@/data/portfolio";
+import { careerCvs } from "@/data/career";
 import { useLanguage, t } from "@/lib/i18n";
 import { hero } from "@/data/uiText";
 import HeroBackground from "@/components/HeroBackground";
@@ -121,6 +122,22 @@ export default function Hero() {
           >
             {t(hero.contactMe, lang)}
           </button>
+        </div>
+
+        {/* CV downloads (FR / EN) */}
+        <div className="mt-4 flex flex-wrap items-center justify-center gap-3 animate-fade-in-up" style={{ animationDelay: "0.7s" }}>
+          {careerCvs.map((cv) => (
+            <a
+              key={cv.lang}
+              href={`${import.meta.env.BASE_URL}${cv.file}`}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 px-5 py-2.5 text-sm glass text-gray-200 font-medium rounded-xl hover:bg-white/10 hover:text-cyan-400 transition-colors"
+            >
+              <FileDown className="w-4 h-4 text-cyan-400" />
+              {t(cv.label, lang)}
+            </a>
+          ))}
         </div>
 
         {/* Scroll Indicator */}
