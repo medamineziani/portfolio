@@ -18,6 +18,7 @@ export interface RoleModel {
   jobTitle: Bilingual;
   path: Bilingual;
   takeaway: Bilingual;
+  mentor?: boolean;
   sourceUrl?: string;
 }
 
@@ -25,6 +26,7 @@ export interface RoleModel {
 export const roleModels: RoleModel[] = [
   {
     name: "Rachid Rabih",
+    mentor: true,
     jobTitle: {
       fr: "Responsable à la Société Générale (États-Unis)",
       en: "Head at Société Générale (USA)",
@@ -107,4 +109,84 @@ export const mobilityProjects: MobilityProject[] = [
       en: "Explore its programmes in business start-up and digital innovation.",
     },
   },
+];
+
+export interface RoadmapStep {
+  phase: Bilingual;
+  period: Bilingual;
+  text: Bilingual;
+}
+
+/** International roadmap (past, present, future), as asked in the CAM course. */
+export const mobilityRoadmap: RoadmapStep[] = [
+  {
+    phase: { fr: "Passé", en: "Past" },
+    period: { fr: "2023 – 2025", en: "2023 – 2025" },
+    text: {
+      fr: "Originaire d'Agadir (Maroc), classes préparatoires scientifiques au Maroc.",
+      en: "From Agadir (Morocco), scientific preparatory classes in Morocco.",
+    },
+  },
+  {
+    phase: { fr: "Présent", en: "Present" },
+    period: { fr: "2025 – aujourd'hui", en: "2025 – today" },
+    text: {
+      fr: "Étudiant international à l'ENSEEIHT (Toulouse) : je vis et j'étudie en France, loin de mon pays d'origine, en français et en anglais.",
+      en: "International student at ENSEEIHT (Toulouse): I live and study in France, far from my home country, in French and English.",
+    },
+  },
+  {
+    phase: { fr: "Futur", en: "Future" },
+    period: { fr: "Facultatif", en: "Optional" },
+    text: {
+      fr: "Madrid, Focke University et Manchester Metropolitan University, si une expérience supplémentaire sert mon projet.",
+      en: "Madrid, Focke University and Manchester Metropolitan University, if an extra experience serves my project.",
+    },
+  },
+];
+
+export interface CivicActivity {
+  title: Bilingual;
+  text: Bilingual;
+  sdgs: { n: number; label: Bilingual }[];
+  skills: Bilingual[];
+}
+
+/** Civic engagement mapped to the UN Sustainable Development Goals (SDGs), with the skills developed. */
+export const civicActivities: CivicActivity[] = [
+  {
+    title: { fr: "Bénévole à la banque alimentaire", en: "Volunteer at the food bank" },
+    text: {
+      fr: "Engagement bénévole auprès d'une banque alimentaire, au service des personnes qui en ont besoin.",
+      en: "Volunteer work at a food bank, serving people in need.",
+    },
+    sdgs: [
+      { n: 2, label: { fr: "Faim zéro", en: "Zero hunger" } },
+      { n: 12, label: { fr: "Consommation et production responsables", en: "Responsible consumption and production" } },
+    ],
+    skills: [
+      { fr: "Esprit d'équipe", en: "Teamwork" },
+      { fr: "Sens du service", en: "Sense of service" },
+    ],
+  },
+  {
+    title: { fr: "Responsable BDE : ateliers maths et informatique (CPGE)", en: "BDE lead: maths and computer science workshops (CPGE)" },
+    text: {
+      fr: "Ateliers pour 10 à 20 participants, supports pédagogiques et événements.",
+      en: "Workshops for 10 to 20 participants, teaching materials and events.",
+    },
+    sdgs: [{ n: 4, label: { fr: "Éducation de qualité", en: "Quality education" } }],
+    skills: [
+      { fr: "Animation d'ateliers", en: "Running workshops" },
+      { fr: "Supports pédagogiques", en: "Teaching materials" },
+      { fr: "Coordination d'événements", en: "Event coordination" },
+    ],
+  },
+];
+
+/** Personal communications (interviews), cited as the course asks: name, personal communication, date. */
+export const personalCommunications = [
+  { name: "Rachid Rabih", year: "2026" },
+  { name: "Salim Quesri", year: "2026" },
+  { name: "Paul", year: "2026" },
 ];

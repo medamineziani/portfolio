@@ -139,11 +139,13 @@ export const ppp = {
     en: "2nd year at ENSEEIHT in Computer Architecture & Networks, after a 1st year in Digital Sciences. My projects are grouped by field:",
   } as Bilingual,
   projectsLabel: { fr: "projets", en: "projects" } as Bilingual,
-  mobilityTitle: { fr: "Mon projet de mobilité internationale", en: "My international mobility project" } as Bilingual,
+  mobilityTitle: { fr: "Mon expérience internationale", en: "My international experience" } as Bilingual,
   mobilityText: {
-    fr: "La mobilité dure 17 semaines en semestre 9, avec un niveau d'anglais B2+ à valider. Voici les trois projets présentés dans ma vidéo :",
-    en: "The mobility lasts 17 weeks in semester 9, with an English level of B2+ to validate. These are the three projects presented in my video:",
+    fr: "Je suis un étudiant international : je suis venu du Maroc étudier en France. J'ai donc déjà une expérience internationale de longue durée et je n'ai pas besoin d'une mobilité supplémentaire pour mon projet.",
+    en: "I am an international student: I came from Morocco to study in France. I therefore already have a long international experience and I do not need an extra mobility for my project.",
   } as Bilingual,
+  roadmapTitle: { fr: "Ma feuille de route internationale", en: "My international roadmap" } as Bilingual,
+  optionalProjects: { fr: "Projets envisagés (facultatifs, présentés dans ma vidéo)", en: "Ideas under consideration (optional, presented in my video)" } as Bilingual,
   mobilityNote: {
     fr: "Projets envisagés, à confirmer avec mon tuteur PPP et le service des relations internationales.",
     en: "Ideas under consideration, to be confirmed with my PPP tutor and the international office.",
@@ -154,8 +156,8 @@ export const ppp = {
   civicDone: { fr: "Déjà réalisé", en: "Already done" } as Bilingual,
   civicGoal: { fr: "Objectif semestre 9", en: "Semester 9 goal" } as Bilingual,
   civicGoalText: {
-    fr: "40 heures d'engagement citoyen. Piste : animer des ateliers d'initiation à l'informatique et à la cybersécurité, dans la continuité de mes ateliers de CPGE.",
-    en: "40 hours of civic engagement. Idea: run introductory computing and cybersecurity workshops, continuing the workshops I ran in preparatory classes.",
+    fr: "40 heures minimum d'engagement citoyen sur 3 ans, avec des activités variées. Première activité : bénévolat à la banque alimentaire. Piste pour la suite : ateliers d'initiation à l'informatique et à la cybersécurité.",
+    en: "At least 40 hours of civic engagement over 3 years, with varied activities. First activity: volunteering at the food bank. Idea for next: introductory computing and cybersecurity workshops.",
   } as Bilingual,
   sustainTitle: { fr: "Numérique sobre", en: "Lean digital" } as Bilingual,
   sustainText: {
@@ -166,6 +168,17 @@ export const ppp = {
   sportText: {
     fr: "Le powerlifting nourrit mes projets Deadlift AI et PowerForm AI : je relie ma pratique sportive à mon métier d'ingénieur.",
     en: "Powerlifting feeds my Deadlift AI and PowerForm AI projects: I connect my sport to my engineering work.",
+  } as Bilingual,
+  sdgTitle: { fr: "Mes engagements et les Objectifs de développement durable (ODD)", en: "My commitments and the Sustainable Development Goals (SDGs)" } as Bilingual,
+  sdgLabel: { fr: "ODD", en: "SDG" } as Bilingual,
+  skillsDeveloped: { fr: "Compétences développées", en: "Skills developed" } as Bilingual,
+  mentorBadge: { fr: "Mentor interviewé", en: "Mentor interviewed" } as Bilingual,
+  sourcesTitle: { fr: "Sources et usage de l'IA", en: "Sources and use of AI" } as Bilingual,
+  commsTitle: { fr: "Communications personnelles", en: "Personal communications" } as Bilingual,
+  commsText: { fr: "Communication personnelle (entretien avec l'auteur)", en: "Personal communication (interview with the author)" } as Bilingual,
+  aiText: {
+    fr: "Ce portfolio, mes CV et le script de ma vidéo ont été réalisés avec l'aide de Claude (Anthropic), un assistant d'IA générative : code du site, mise en page des CV, aide à la rédaction et à la traduction FR/EN. Les images d'accueil et de certains projets ont été générées avec Higgsfield (modèle Nano Banana Pro). Les informations sur mon parcours, mes projets et mes choix sont les miens : je reste responsable du contenu.",
+    en: "This portfolio, my CVs and the script of my video were made with the help of Claude (Anthropic), a generative AI assistant: site code, CV layout, help with writing and FR/EN translation. The hero image and some project images were generated with Higgsfield (Nano Banana Pro model). The information about my path, my projects and my choices is mine: I remain responsible for the content.",
   } as Bilingual,
   careerTitle: { fr: "Mon projet de carrière", en: "My career project" } as Bilingual,
   careerGoal: {

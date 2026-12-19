@@ -19,6 +19,9 @@ import {
   pitchVideoUrl,
   roleModels,
   mobilityProjects,
+  mobilityRoadmap,
+  civicActivities,
+  personalCommunications,
 } from "@/data/career";
 import { useLanguage, t } from "@/lib/i18n";
 import { ppp as text, projects as projectsText } from "@/data/uiText";
@@ -156,6 +159,18 @@ export default function Ppp() {
                 </span>
               ))}
             </div>
+            <h4 className="text-lg font-semibold text-white mb-3">{t(text.roadmapTitle, lang)}</h4>
+            <div className="grid md:grid-cols-3 gap-6 mb-10">
+              {mobilityRoadmap.map((step, i) => (
+                <div key={i} className={card}>
+                  <p className="text-xs font-medium text-cyan-400 mb-1">
+                    {t(step.phase, lang)} · {t(step.period, lang)}
+                  </p>
+                  <p className="text-sm text-gray-300 leading-relaxed">{t(step.text, lang)}</p>
+                </div>
+              ))}
+            </div>
+            <h4 className="text-lg font-semibold text-white mb-3">{t(text.optionalProjects, lang)}</h4>
             <div className="grid md:grid-cols-3 gap-6">
               {mobilityProjects.map((m, i) => (
                 <div key={i} className={card}>
@@ -213,6 +228,34 @@ export default function Ppp() {
                 <p className="text-xs text-cyan-400 mb-4">{t(text.civicDone, lang)}</p>
                 <p className="text-sm text-gray-400 leading-relaxed">{t(text.sustainText, lang)}</p>
               </div>
+            </div>
+
+            <h4 className="text-lg font-semibold text-white mt-10 mb-3">{t(text.sdgTitle, lang)}</h4>
+            <div className="grid md:grid-cols-2 gap-6">
+              {civicActivities.map((a, i) => (
+                <div key={i} className={card}>
+                  <p className="font-semibold text-white mb-1">{t(a.title, lang)}</p>
+                  <p className="text-sm text-gray-400 leading-relaxed mb-3">{t(a.text, lang)}</p>
+                  <div className="flex flex-wrap gap-2 mb-3">
+                    {a.sdgs.map((g) => (
+                      <span
+                        key={g.n}
+                        className="px-3 py-1 text-xs rounded-full bg-cyan-500/10 border border-cyan-500/20 text-cyan-300"
+                      >
+                        {t(text.sdgLabel, lang)} {g.n} · {t(g.label, lang)}
+                      </span>
+                    ))}
+                  </div>
+                  <p className="text-xs text-gray-500 mb-1">{t(text.skillsDeveloped, lang)}</p>
+                  <div className="flex flex-wrap gap-2">
+                    {a.skills.map((k, j) => (
+                      <span key={j} className="px-2 py-0.5 text-xs rounded-lg bg-white/5 border border-white/10 text-gray-300">
+                        {t(k, lang)}
+                      </span>
+                    ))}
+                  </div>
+                </div>
+              ))}
             </div>
           </TabsContent>
 
@@ -281,6 +324,11 @@ export default function Ppp() {
                 <div key={r.name} className={card}>
                   <UserRound className="w-6 h-6 text-cyan-400 mb-3" />
                   <p className="font-semibold text-white">{r.name}</p>
+                  {r.mentor && (
+                    <span className="inline-block mt-1 mb-1 px-2 py-0.5 text-xs rounded-full bg-cyan-500 text-black font-medium">
+                      {t(text.mentorBadge, lang)}
+                    </span>
+                  )}
                   <p className="text-xs text-cyan-400 mb-3">{t(r.jobTitle, lang)}</p>
                   <p className="text-sm text-gray-400 leading-relaxed mb-3">{t(r.path, lang)}</p>
                   <p className="text-xs text-gray-500 mb-1">{t(text.takeaway, lang)}</p>
@@ -314,6 +362,19 @@ export default function Ppp() {
                 </div>
               </div>
             )}
+
+            <div className={`${card} mt-10`}>
+              <h4 className="text-lg font-semibold text-white mb-3">{t(text.sourcesTitle, lang)}</h4>
+              <p className="text-xs text-gray-500 mb-1">{t(text.commsTitle, lang)}</p>
+              <ul className="mb-4 space-y-1 text-sm text-gray-400">
+                {personalCommunications.map((c) => (
+                  <li key={c.name}>
+                    {c.name}. {t(text.commsText, lang)}, {c.year}.
+                  </li>
+                ))}
+              </ul>
+              <p className="text-sm text-gray-400 leading-relaxed">{t(text.aiText, lang)}</p>
+            </div>
           </TabsContent>
         </Tabs>
       </div>
