@@ -115,6 +115,15 @@ export default function Ppp() {
                 <button className={btnGhost} onClick={() => scrollTo("#internships")}>
                   {t(text.seeInternships, lang)}
                 </button>
+                <a
+                  href={`${import.meta.env.BASE_URL}ppp/PPP_Mohamed_Amine_Ziani.pdf`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={btnGhost}
+                >
+                  <FileText className="w-4 h-4" />
+                  {t(text.presentation, lang)}
+                </a>
               </div>
             </div>
           </TabsContent>

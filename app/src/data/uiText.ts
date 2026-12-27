@@ -133,6 +133,7 @@ export const ppp = {
   seeProjects: { fr: "Voir mes projets", en: "See my projects" } as Bilingual,
   seeEducation: { fr: "Formation", en: "Education" } as Bilingual,
   seeInternships: { fr: "Stages", en: "Internships" } as Bilingual,
+  presentation: { fr: "Ma présentation PPP (PDF)", en: "My PPP presentation (PDF, in French)" } as Bilingual,
   courseTitle: { fr: "Mon parcours d'ingénieur", en: "My engineering path" } as Bilingual,
   courseText: {
     fr: "2ᵉ année à l'ENSEEIHT en Architecture des Ordinateurs et Réseaux, après une 1ʳᵉ année en Sciences du Numérique. Mes projets sont classés par domaine :",
