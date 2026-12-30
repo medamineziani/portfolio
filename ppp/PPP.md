@@ -20,8 +20,8 @@ Keep dates, titles and project names identical on the CV, LinkedIn and the e-por
 
 **Headline (limit 220 characters)**
 
-- EN (154): `2nd-year engineering student at ENSEEIHT (ASR) | Systems, networks & FPGA | C, VHDL, Python | Seeking a 2-month internship, June-September 2027 | Toulouse`
-- FR (137): `Élève-ingénieur 2A ENSEEIHT (ASR) | Systèmes, réseaux & FPGA | C, VHDL, Python | Recherche un stage de 2 mois, juin-sept. 2027 | Toulouse`
+- EN (154): `2nd-year engineering student at ENSEEIHT (ASR) | Systems, networks & FPGA | C, VHDL, Python | Seeking a 3-month internship, June-September 2027 | Toulouse`
+- FR (137): `Élève-ingénieur 2A ENSEEIHT (ASR) | Systèmes, réseaux & FPGA | C, VHDL, Python | Recherche un stage de 3 mois, juin-sept. 2027 | Toulouse`
 
 **About (EN)**
 
@@ -31,7 +31,7 @@ I like to understand a system from the hardware up to the application. Recent wo
 
 Internships in Agadir: IT network administration (VLAN, DHCP/DNS, troubleshooting) and Industry 4.0 projects (IoT simulator in Python/C, VLAN/OSPF/QoS network design in Cisco Packet Tracer, OpenCV pallet quality-control PoC).
 
-Looking for a 2-month internship between June and September 2027 in systems, networking, embedded/FPGA or cybersecurity. Code: github.com/medamineziani | Portfolio: medamineziani.github.io/portfolio
+Looking for a 3-month internship between June and September 2027 in systems, networking, embedded/FPGA or cybersecurity. Code: github.com/medamineziani | Portfolio: medamineziani.github.io/portfolio
 
 **About (FR)**
 
@@ -41,7 +41,7 @@ J'aime comprendre un système du matériel jusqu'à l'application. Travaux réce
 
 Stages à Agadir : administration réseau IT (VLAN, DHCP/DNS, dépannage) et projets Industrie 4.0 (simulateur IoT Python/C, réseau VLAN/OSPF/QoS sous Cisco Packet Tracer, PoC de contrôle qualité de palettes avec OpenCV).
 
-Je recherche un stage de 2 mois entre juin et septembre 2027 en systèmes, réseaux, embarqué/FPGA ou cybersécurité. Code : github.com/medamineziani | Portfolio : medamineziani.github.io/portfolio
+Je recherche un stage de 3 mois entre juin et septembre 2027 en systèmes, réseaux, embarqué/FPGA ou cybersécurité. Code : github.com/medamineziani | Portfolio : medamineziani.github.io/portfolio
 
 Course reminders: city filled in (Toulouse, not only France), a real photo (never AI-generated), 2 or 3 short recommendations (internship supervisors).
 

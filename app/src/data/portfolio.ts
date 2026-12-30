@@ -23,8 +23,8 @@ export const personalInfo = {
   github: "github.com/medamineziani",
   githubUrl: "https://github.com/medamineziani",
   availability: {
-    fr: "Stage de 2 mois entre juin et septembre 2027",
-    en: "2-month internship between June and September 2027",
+    fr: "Stage de 3 mois entre juin et septembre 2027",
+    en: "3-month internship between June and September 2027",
   } as Bilingual,
 };
 

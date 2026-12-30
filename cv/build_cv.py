@@ -36,7 +36,7 @@ CONTENT = {
     "fr": {
         "lang": "fr",
         "title": "Élève-ingénieur ENSEEIHT — Architecture des Ordinateurs et Réseaux (ASR)",
-        "avail": "Recherche un stage de 2 mois entre juin et septembre 2027",
+        "avail": "Recherche un stage de 3 mois entre juin et septembre 2027",
         "city": "Toulouse, France",
         "h_profile": "Profil",
         "profile": (
@@ -107,7 +107,7 @@ CONTENT = {
     "en": {
         "lang": "en",
         "title": "Engineering Student, ENSEEIHT — Computer Architecture & Networks (ASR)",
-        "avail": "Seeking a 2-month internship between June and September 2027",
+        "avail": "Seeking a 3-month internship between June and September 2027",
         "city": "Toulouse, France",
         "h_profile": "Profile",
         "profile": (
